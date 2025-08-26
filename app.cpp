@@ -2,8 +2,12 @@
 using namespace std;
 
 int main(){
-    cout << "WELCOME TO MY APP!" << endl;
-    cout << "I'm using git!" << endl;
+    int x = 20;
+    int y = 20;
+
+    cout << "Welcome to my APP!" << endl;
+    cout << "Just a new line!" << endl;
+    cout << x << " + " << y << " = " << x+y << endl;
+
     return 0;
 }
-
